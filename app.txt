@@ -1,0 +1,17 @@
+Web Version URL
+===============
+Deploy this project to Streamlit Community Cloud to receive the web-based
+interface mark (up to 20 pts).
+
+Deployment steps:
+1. Push the entire 00021004/ folder to a public GitHub repository.
+2. Go to https://share.streamlit.io and sign in with GitHub.
+3. Click "New app", select your repository, set:
+     Branch : main
+     Main file path : app.py
+4. Click "Deploy".  Streamlit will install requirements.txt automatically.
+5. Copy the generated URL (e.g. https://your-app.streamlit.app) and
+   paste it below.
+
+Deployed URL:
+[PASTE YOUR STREAMLIT URL HERE AFTER DEPLOYMENT]

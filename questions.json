@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "How often do you review study material after your first learning session?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 2,
+    "question": "How often do you revisit the same material after increasing time intervals (e.g., 1 day, 3 days, 1 week)?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 3,
+    "question": "How often do you use spaced repetition techniques (planned review schedule)?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 4,
+    "question": "How often do you forget information shortly after studying it?",
+    "reverse": true,
+    "options": [
+      {"label": "Never",     "score": 4},
+      {"label": "Rarely",    "score": 3},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 1},
+      {"label": "Always",    "score": 0}
+    ]
+  },
+  {
+    "id": 5,
+    "question": "How often do you use flashcards for reviewing information?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 6,
+    "question": "How often do you test yourself instead of just rereading notes?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 7,
+    "question": "How often do you schedule your study sessions in advance?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 8,
+    "question": "How often do you feel that repeated reviews improve your memory?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 9,
+    "question": "How often do you rely on cramming instead of spaced learning?",
+    "reverse": true,
+    "options": [
+      {"label": "Never",     "score": 4},
+      {"label": "Rarely",    "score": 3},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 1},
+      {"label": "Always",    "score": 0}
+    ]
+  },
+  {
+    "id": 10,
+    "question": "How often do you remember information weeks after learning it?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 11,
+    "question": "How often do you use apps for spaced repetition?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 12,
+    "question": "How often do you review difficult topics more frequently than easy ones?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 13,
+    "question": "How often do you track your learning progress over time?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 14,
+    "question": "How often do you feel confident recalling information without notes?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  },
+  {
+    "id": 15,
+    "question": "How often do you adjust your review schedule based on your memory performance?",
+    "reverse": false,
+    "options": [
+      {"label": "Never",     "score": 0},
+      {"label": "Rarely",    "score": 1},
+      {"label": "Sometimes", "score": 2},
+      {"label": "Often",     "score": 3},
+      {"label": "Always",    "score": 4}
+    ]
+  }
+]

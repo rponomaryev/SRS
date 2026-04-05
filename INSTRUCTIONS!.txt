@@ -1,0 +1,48 @@
+Spaced Repetition System Adoption and Long-Term Memory Retention Survey
+Student ID: 00021004
+===============================================================
+
+*HOW TO RUN*
+----------
+
+1. CONSOLE VERSION (no extra packages needed)
+   - console_survey.py 
+     Just open this file and push "Go" button
+   - python console_survey.py
+     Or just type this command in the Terminal *(without sign "-" at the beginning)
+
+2. GUI VERSION (Tkinter - ships with Python, no install needed)
+     - console_survey.py 
+     Just open this file and push "Go" button
+     - python gui_survey.py
+     Or just type this command in the Terminal *(without sign "-" at the beginning)
+   
+
+3. STREAMLIT WEB VERSION
+   Open following link:
+
+SURVEY DETAILS
+--------------
+  Topic         : Spaced Repetition & Memory Survey (SRS)
+  Questions     : 15 questions (Q4 and Q9 are reverse-scored)
+  Answer options: 5 per question - Never / Rarely / Sometimes / Often / Always
+  Max score     : 60 points
+  States        : 6 psychological states
+     0-9   Critical Learning Inefficiency
+    10-19  Basic Learning Strategy
+    20-29  Developing Learner
+    30-39  Consistent Practitioner
+    40-49  Advanced Memory User
+    50-60  SRS Master
+
+SAVE FORMATS SUPPORTED
+-----------------------
+  .txt  - Plain text report
+  .csv  - CSV spreadsheet
+  .json - Structured JSON (full data, fully reloadable)
+
+PYTHON VERSION
+--------------
+  Developed and tested on Python 3.12.
+  No third-party packages are needed to run the console or GUI versions.
+  Only 'streamlit' is needed for the web version
